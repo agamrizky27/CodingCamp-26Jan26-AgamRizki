@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">😊</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Our Profile</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Message Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hi <span id="userName"></span>, Welcome To Website</h2>
+
+    <div class="placeholder">
+        1366 x 578
+    </div>
+</section>
+
+<section class="hq">
+    <h3>Our Headquarter</h3>
+    <div class="hq-list">
+        <div class="hq-item">
+            <div class="circle"></div>
+            <p>Jakarta</p>
+        </div>
+        <div class="hq-item">
+            <div class="circle"></div>
+            <p>Bandung</p>
+        </div>
+        <div class="hq-item">
+            <div class="circle"></div>
+            <p>Surabaya</p>
+        </div>
+    </div>
+</section>
+
+<section class="message">
+    <form id="contactForm">
+        <h3>Message Us</h3>
+
+        <label>Nama</label>
+        <input type="text" id="nama" required>
+
+        <label>Tanggal Lahir</label>
+        <input type="date" id="tanggal" required>
+
+        <label>Jenis Kelamin</label>
+        <div class="radio-group">
+            <label><input type="radio" name="jk" value="Laki-Laki" required> Laki-Laki</label>
+            <label><input type="radio" name="jk" value="Perempuan"> Perempuan</label>
+        </div>
+
+        <label>Pesan</label>
+        <textarea id="pesan" rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="result" id="result">
+        <p><b>Current time :</b> -</p>
+        <p><b>Nama :</b> -</p>
+        <p><b>Tanggal Lahir :</b> -</p>
+        <p><b>Jenis Kelamin :</b> -</p>
+        <p><b>Pesan :</b> -</p>
+    </div>
+</section>
+
+<footer>
+    Created by Agam Rizki
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
